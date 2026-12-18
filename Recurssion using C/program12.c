@@ -1,6 +1,5 @@
 //Accept array from user & small character (recurrision) with one static variable
 
-
 #include<stdio.h>
 
    
